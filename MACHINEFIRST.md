@@ -135,7 +135,7 @@ claims:
     proof_target: "model"
     refinement_ref: null
     claimed_level: "proved"
-    claim_scope: "model_only"
+    claim_scope: "model_specification"
     evidence_ref:
       artifact_id: "ART-COQ-PROJ-01"
       symbol: "Projection"
