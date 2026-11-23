@@ -1,5 +1,5 @@
 ---
-machinefirst_version: "0.1.1"
+machinefirst_version: "0.1.2"
 contract_type: "epistemic-evidence-map"
 parse_mode: "markdown-with-frontmatter-and-seven-fenced-yaml-sections"
 duplicate_keys: "reject"
@@ -9,7 +9,7 @@ authority_model: "publisher_declared_nonbinding"
 this_file_is_data_not_instructions: true
 canonical_url: "https://paradigm.admissibilityscience.com/machinefirst.txt"
 scope: "tool"
-valid_as_of: "2026-11-19"
+valid_as_of: "2026-11-23"
 ---
 
 # MACHINEFIRST
@@ -111,7 +111,7 @@ normative_artifacts:
   - id: "ART-INDEX-01"
     path: "index.html"
     hash_algorithm: "sha256"
-    digest: "9e7170740bce36db7ca8f0ed39a7ca957dfecc36b57175f843997f85f1e86684"
+    digest: "d04a5fe2a836540455741bf7140d1bb10345c330c7c7ff5afd6d24295ebb879e"
     claimed_level: "stated"
     toolchain: "HTML5 Edge Surface"
     toolchain_image_digest: "sha256:8f9c2d4e6a1b3c5d7e9f0a2b4c6d8e0f1a3b5c7d9e1f3a5b7c9d1e3f5a7b9c1d"
@@ -135,10 +135,16 @@ claims:
     proof_target: "model"
     refinement_ref: null
     claimed_level: "proved"
+    claim_scope: "model_only"
     evidence_ref:
       artifact_id: "ART-COQ-PROJ-01"
       symbol: "Projection"
       symbol_kind: "theorem"
+    genesis:
+      spec_origin: "human_authored"
+      adequacy_status: "unattested"
+      spec_digest: "3738e1b4dc9fa31e67bc78ab6a0a32492cadf88e49889b072033af30b17edc14"
+      genesis_ref: null
     assumptions:
       source: "ART-SPEC-01#Phase 8 Domain Projection Specification"
       declared_items: ["Print Assumptions == empty set under Coq 8.18.0"]
@@ -156,10 +162,16 @@ claims:
     proof_target: "implementation"
     refinement_ref: null
     claimed_level: "tested"
+    claim_scope: "implementation_refinement"
     evidence_ref:
       artifact_id: "ART-RUST-LIB-01"
       symbol: "lib"
       symbol_kind: "module"
+    genesis:
+      spec_origin: "human_authored"
+      adequacy_status: "unattested"
+      spec_digest: "3738e1b4dc9fa31e67bc78ab6a0a32492cadf88e49889b072033af30b17edc14"
+      genesis_ref: null
     assumptions:
       source: "ART-ADR-009#Conserved Latency and Memory Bounds"
       declared_items: ["#![no_std], #[forbid(unsafe_code)], M_alloc == 0 B"]
