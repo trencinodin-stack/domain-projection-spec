@@ -21,7 +21,7 @@ This specification defines the Domain Projection Paradigm (ARC-SPEC-2026-DPP-01)
    Per Section 6 of the Arcstone Canonical Manifest, agents and auditors must maintain strict disciplinary separation:
    - **Reference Specification Layer (`ARC-CAPSTONE-2026-SYNTH-01-REV19`):** Pure continuous kinetics, Lie derivative boundary handoffs ($F_L \equiv B$), closed-form stopping envelopes ($M_{\text{stop}}^L$), and certified timing contracts. Closed and verified analytically on paper.
    - **Verification & Execution Harness (`domain-projection-spec`):** Downstream implementation realization comprising machine-checked Coq proof objects, freestanding `#![no_std]` Rust kernels, and discrete Gronwall witnesses ($\gamma \in \mathbb{Q}$). Realization tests verify conformance without reopening the reference specification.
-    - **Non-Normative Indexing & LLM Surfaces:** Discovery manifests (`AGENTS.md`, `llms.txt`), web pages, and external LLM checks are non-normative indexing surfaces and carry zero execution or proof authority ($I_3$).
+    - **Non-Normative Indexing & LLM Surfaces:** Discovery manifests (`AGENTS.md`, `llms.txt`) and web pages are tracked as normative artifacts in `MACHINEFIRST.md` for digest/mirror parity while carrying zero proof or execution authority ($I_3$); external LLM checks remain non-normative.
 
 4. **Proof Verification Standard:**
    - Proof scripts in `proofs/` (`Invariants.v`, `Projection.v`) must compile cleanly under Coq 8.18.0 via `proofs/_CoqProject`.
@@ -54,7 +54,7 @@ This specification defines the Domain Projection Paradigm (ARC-SPEC-2026-DPP-01)
 
 8. **Refinement Airlock & Operational Drag Isolation ($C_{\text{ops}} = 0$):**
    - Autonomous agents and verifiers must NOT inject heavy SMT solving, theorem-prover toolchain orchestration, or cross-language translation-validation dependencies into this repository.
-   - All mechanized simulation and extraction verification loops are decoupled and absorbed downstream by `arcstone-refinement-harness` (and replicable on new `#![no_std]` crates via the `arcstone-airlock-blueprint` `v0.1.0` template) to preserve strict zero operational drag ($C_{\text{ops}} = 0$) and baseline stability across the `domain-projection-spec` core.
+   - All mechanized simulation and extraction verification loops are decoupled and absorbed downstream by `arcstone-refinement-harness` to preserve strict zero operational drag ($C_{\text{ops}} = 0$) and baseline stability across the `domain-projection-spec` core.
 
 ---
 
@@ -62,7 +62,7 @@ This specification defines the Domain Projection Paradigm (ARC-SPEC-2026-DPP-01)
 
 > **Scope Notice:** `https://paradigm.admissibilityscience.com` is a read-only static discovery surface. All effectful commercial and academic intake requests execute exclusively against `https://gate.arcstoneos.com` (`path-b-sanitizer` `v1.3.3-EXEC`).
 
-- -*Endpoint & Auth:** `POST https://gate.arcstoneos.com` (No bearer token required; CORS `POST, GET, OPTIONS` enabled; `GET /` returns active health metadata).
+- **Endpoint & Auth:** `POST https://gate.arcstoneos.com` (No bearer token required; CORS `POST, GET, OPTIONS` enabled; `GET /` returns active health metadata).
 - **Required Header:** `Content-Type: application/json`
 - **Strict Validation Precedence & HTTP/POSIX Mapping:**
   1. **Method Gate:** Non-`POST`/`GET`/`OPTIONS` returns HTTP `405` (`X-Arcstone-Exit: POSIX_40_METHOD_DISALLOWED`).
@@ -76,9 +76,9 @@ This specification defines the Domain Projection Paradigm (ARC-SPEC-2026-DPP-01)
   - For commercial billing, `amount_cents` *(integer USD cents)* is silently clamped to a `$1,000` floor (`100000`) when omitted or `< 100000`, and clamped to a `$100,000` ceiling (`10000000`) when `> 10000000` (decimal unit clamp applied).
   - Including any of `orcid_id`, `institution_id`, `proof_pi_dae`, or `verifiable_credential_id` routes the request to `EXECUTE_ACADEMIC_CREDENTIAL_VERIFY` rather than commercial invoicing.
 - **Closed-Alphabet Allowed Keys (`CSS-01` — 24 Keys Only):**
-  - **Commercial & Core (12):** `agent_id` **string*), `agent_type` **string**, `amount_cents` **integer**, `action` *(string, e.g., `"COMMERCIAL_INTAKE"`)*, `target` **string**, `pair` **string**, `vector` *(string/array)*, `ast_hash` **string**, `client_email` **string**, `customer_email` **string**, `requester_entity` **object/string**, `raw_payload_str` **string**
+  - **Commercial & Core (12):** `agent_id` **string**, `agent_type` **string**, `amount_cents` **integer**, `action` *(string, e.g., `"COMMERCIAL_INTAKE"`)*, `target` **string**, `pair` **string**, `vector` *(string/array)*, `ast_hash` **string**, `client_email` **string**, `customer_email` **string**, `requester_entity` **object/string**, `raw_payload_str` **string**
   - **Academic & ZK (7):** `orcid_id` **string**, `institution_id` **string**, `proof_pi_dae` **string**, `verifiable_credential_id` **string**, `cae_level` *(integer/string)*, `syllabus_ref` **string**, `coq_proof_hash` **string**
-  - **Continuous Observation (5):** `noise_bound` *(number/string)*, `gamma_witness` **string**, `observation_token` **string**, `tau_eval` *(number/string)*, `d_latch` *(number/string**
+  - **Continuous Observation (5):** `noise_bound` *(number/string)*, `gamma_witness` **string**, `observation_token` **string**, `tau_eval` *(number/string)*, `d_latch` *(number/string)*
 
 ### Canonical `$5,000` Commercial Intake Example
 ```bash
