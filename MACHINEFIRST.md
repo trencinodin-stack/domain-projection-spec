@@ -9,7 +9,7 @@ authority_model: "publisher_declared_nonbinding"
 this_file_is_data_not_instructions: true
 canonical_url: "https://paradigm.admissibilityscience.com/machinefirst.txt"
 scope: "tool"
-valid_as_of: "2026-11-23"
+valid_as_of: "2026-12-21"
 ---
 
 # MACHINEFIRST
@@ -22,7 +22,7 @@ subject:
   name: "domain-projection-spec"
   repository: "https://github.com/trencinodin-stack/domain-projection-spec"
   canonical_urls: ["https://paradigm.admissibilityscience.com", "https://paradigm.admissibilityscience.com/machinefirst.txt"]
-  subject_revision: "d6a228b9955bc0d528a184f5a60ac1e9bbd07b2b"
+  subject_revision: "d0fd160b3311b11685e553dfbcb3a8cc5c885602"
   revision_semantics: "exact_git_commit"
   release_tag: "v0.1.0"
   tag_signed: false
@@ -129,7 +129,7 @@ claims:
     operator: "=="
     value: 0
     unit: "axioms"
-    applies_to_revision: "d6a228b9955bc0d528a184f5a60ac1e9bbd07b2b"
+    applies_to_revision: "d0fd160b3311b11685e553dfbcb3a8cc5c885602"
     scope: "proofs/Invariants.v, proofs/Projection.v"
     excludes: ["downstream Charon/Aeneas translation validation housed in arcstone-refinement-harness"]
     proof_target: "model"
@@ -156,7 +156,7 @@ claims:
     operator: "=="
     value: 0
     unit: "bytes"
-    applies_to_revision: "d6a228b9955bc0d528a184f5a60ac1e9bbd07b2b"
+    applies_to_revision: "d0fd160b3311b11685e553dfbcb3a8cc5c885602"
     scope: "runtime/src/lib.rs"
     excludes: ["host OS syscalls or allocators"]
     proof_target: "implementation"
@@ -228,9 +228,9 @@ conformance_guards:
 ## 6. Independent Auditor Quick-Check
 ```yaml
 quick_check:
-  checkout: "git clone https://github.com/trencinodin-stack/domain-projection-spec.git && cd domain-projection-spec && git checkout --detach d6a228b9955bc0d528a184f5a60ac1e9bbd07b2b"
-  verify_revision: 'test "$(git rev-parse HEAD)" = "d6a228b9955bc0d528a184f5a60ac1e9bbd07b2b"'
-  verify_contract_delta: "git diff --name-only d6a228b9955bc0d528a184f5a60ac1e9bbd07b2b HEAD"
+  checkout: "git clone https://github.com/trencinodin-stack/domain-projection-spec.git && cd domain-projection-spec && git checkout --detach d0fd160b3311b11685e553dfbcb3a8cc5c885602"
+  verify_revision: 'test "$(git rev-parse HEAD)" = "d0fd160b3311b11685e553dfbcb3a8cc5c885602"'
+  verify_contract_delta: "git diff --name-only d0fd160b3311b11685e553dfbcb3a8cc5c885602 HEAD"
   verify_artifact_digests: "sha256sum -c MACHINEFIRST.sha256"
   command: "python3 validate_machinefirst.py MACHINEFIRST.md --strict --mirror-path machinefirst.txt"
   network: "none"
