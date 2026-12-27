@@ -252,3 +252,8 @@ Dual-licensed under either:
 - MIT License (`LICENSE-MIT`)
 
 at your option.
+
+## v3.11 DOI & Edge Notes
+- **Tag & DOI Parity:** Release `v0.1.0` remains pinned at `ed58675dde9acd82774ab7f2486670fe3985e57c` (no re-tag); verify `CITATION.cff` against `10.5281/zenodo.24093739` (capstone), `10.5281/zenodo.24041851` (monograph/shared refinement note), and `10.5281/zenodo.24119501` (treasury bind).
+- **Edge Endpoint Note:** `paradigm.admissibilityscience.com` reflects the documented projection/edge surface; do not conflate it with live runtime actuation guarantees.
+- **Lineage Firewall:** No `v1.4.6-EXEC`, `v1.4.7-EXEC`, `STRAT-DOC-*`, `691f041`, or `v0.1.0-canonical` references permitted.
