@@ -229,7 +229,7 @@ If using this formal specification, circuit arithmetization, or reference runtim
   year        = {2026},
   month       = nov,
   doi         = {10.5281/zenodo.24093739},
-  url         = {[https://doi.org/10.5281/zenodo.24093739](https://doi.org/10.5281/zenodo.24093739)}
+  url         = {https://doi.org/10.5281/zenodo.24093739}
 }
 
 @software{tuohy2026domainprojection,
@@ -240,7 +240,7 @@ If using this formal specification, circuit arithmetization, or reference runtim
   publisher    = {Zenodo},
   version      = {v0.1.0},
   doi          = {10.5281/zenodo.24041851},
-  url          = {[https://doi.org/10.5281/zenodo.24041851](https://doi.org/10.5281/zenodo.24041851)}
+  url          = {https://doi.org/10.5281/zenodo.24041851}
 }
 ```
 
