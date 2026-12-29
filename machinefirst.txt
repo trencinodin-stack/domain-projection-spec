@@ -97,7 +97,7 @@ normative_artifacts:
   - id: "ART-LLMS-01"
     path: "llms.txt"
     hash_algorithm: "sha256"
-    digest: "34736cee9e69486de815341d8f2dedce3d053acbfbaa9e99a1360086ca46f9cd"
+    digest: "2372817327cce84ac6b9924b8384acff32990af03e7996de343ec3a3f47af06d"
     claimed_level: "stated"
     toolchain: "UTF-8 Markdown Discovery Index"
     toolchain_image_digest: "sha256:8f9c2d4e6a1b3c5d7e9f0a2b4c6d8e0f1a3b5c7d9e1f3a5b7c9d1e3f5a7b9c1d"
