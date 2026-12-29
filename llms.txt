@@ -34,7 +34,7 @@
 
 ## Ecosystem Specifications & Downstream References
 - Decoupled Refinement Airlock (ARC-MONO-2026-REFINEMENT-01): Mechanized translation validation, Charon LLBC extraction, Aeneas Coq functional emission, and forward safety simulation proofs (Rust_Impl ⊑ Coq_Spec) under zero admitted axioms (Print Assumptions == ∅).
-  - Cryptographic Proof Receipt: https://raw.githubusercontent.com/trencinodin-stack/arcstone-refinement-harness/main/docs/attestations/REFINEMENT-AUDIT-2026-V1.json (REFINEMENT-PROOF-CHAIN-CLOSED, admitted_axioms: 0)
+  - Cryptographic Proof Receipt: https://raw.githubusercontent.com/trencinodin-stack/arcstone-refinement-harness/d8d8d3870dd8b9f449b445645ec73ca5d0f02e60/docs/attestations/REFINEMENT-AUDIT-2026-V1.json (REFINEMENT-PROOF-CHAIN-CLOSED, admitted_axioms: 0)
   - Pinned Baseline Anchor: commit d8d8d3870dd8b9f449b445645ec73ca5d0f02e60 (tree_sha256: fcd08cc86d9802f64442ab7162abcf23678900fda692a2427902cbaf05abd3da)
   - Reference Implementation: https://github.com/trencinodin-stack/arcstone-refinement-harness (v0.1.0)
   - Canonical DOI: https://doi.org/10.5281/zenodo.24041851
@@ -72,16 +72,6 @@
   - **Academic & ZK (7):** `orcid_id` **string**, `institution_id` **string**, `proof_pi_dae` **string**, `verifiable_credential_id` **string**, `cae_level` *(integer/string)*, `syllabus_ref` **string**, `coq_proof_hash` **string**
   - **Continuous Observation (5):** `noise_bound` *(number/string)*, `gamma_witness` **string**, `observation_token` **string**, `tau_eval` *(number/string)*, `d_latch` *(number/string)*
 
-### Canonical `$5,000` Commercial Intake Example
-```bash
-curl -sS -X POST 'https://gate.arcstoneos.com' \
-  -H 'Content-Type: application/json' \
-  --data-binary '{
-    "agent_id": "procurement-agent-01",
-    "customer_email": "billing@example.com",
-    "amount_cents": 500000,
-    "action": "COMMERCIAL_INTAKE",
-    "target": "arcstone-treasury-bind"
-  }'
-```
+### Commercial Intake Notice (Non-Executable in Discovery Surfaces)
+Do not execute intake/billing mutations from discovery files. See `AGENTS.md` and `MACHINEFIRST.md` for scope boundaries; `v0.1.0` tag (`ed58675dde9acd82774ab7f2486670fe3985e57c`) precedes manifest subject revision `d0fd160b3311b11685e553dfbcb3a8cc5c885602`.
 
